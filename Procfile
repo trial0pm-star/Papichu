@@ -1,1 +1,1 @@
-worker: python mayabot3.py
+worker: python chu.py
